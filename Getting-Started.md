@@ -1,4 +1,4 @@
-Before you can start using the Sprout API or SDK you must first create an account. Please visit contact us to enroll. Please note that we do not offer any free accounts or test accounts for developers at this time.
+Before you can start using the Sprout API or SDK you must first create an account. Please contact us to enroll. Please note that we do not offer any free accounts or test accounts for developers at this time.
 
 After your account is created, login to your dashboard at https://sprout.online. Navigate to the TOOLS section and click on the API icon. From here you can retrieve your client id (cid) and api secret (sec) that are necessary to make any calls or configure your SDK.
 
