@@ -1,4 +1,4 @@
-These terms of use (“Terms”) are between you (“you”) (the developer/user, and/or the organization you represent—being an Sprout Subscriber, Partner, or an entity interested in receiving Sprout services) and us.  You agree to the following terms:
+These terms of use (“Terms”) are between you (“you”) (the developer/user, and/or the organization you represent—being an Sprout customer, Partner, or an entity interested in receiving Sprout services) and us.  You agree to the following terms:
 
 Except as otherwise indicated herein, we reserve all rights, title and interest in and to all intellectual property rights (including all patent, trademark, copyright, trade secret, and other proprietary rights) subsisting in the Sprout API Portal, Sprout Marks, the Sprout Platform (including its documentation and specifications), and all other Sprout technology or services.
 
@@ -23,6 +23,6 @@ o	(ii) creating and displaying information and content on, through, or within Ap
 o	(iii) ensuring that Applications and the use thereof do not violate or infringe the proprietary rights, including intellectual property rights, of any third party;
 o	(iv) ensuring that Applications are not and your use of the Sprout Platform is not offensive, profane, obscene, libelous or otherwise illegal;
 o	(v) ensuring that Applications do not contain or introduce malicious software into the Sprout Platform, any Data or other data stored or transmitted by the Sprout Platform;
-o	(vi) ensuring that Applications are not designed to or utilized for “spamming” any Sprout Subscribers or Partners; and
+o	(vi) ensuring that Applications are not designed to or utilized for “spamming” any Sprout, Customers, Subscribers or Partners; and
 o	(vii) complying with all applicable local, state, national and international laws and regulations, including, without limitation, all applicable export control laws, and maintain all licences, permits and other permissions necessary to exercise your licensed rights hereunder.
 
