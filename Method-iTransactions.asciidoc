@@ -1,0 +1,77 @@
+The iTransactions action allows you to assign certain sales transactions to a phone number.
+Requested Parameters:
+
+"act" => "iTransaction",
+"phone" => '7135038499',
+"transaction" => $transaction
+
+
+Transactions format:
+{
+   "service_customer_id": string,
+   "transaction_id": string,
+   "transaction_date": date,
+   "transaction_total": string,
+   "source": string,
+   "items": [
+       {
+           "product_name": string,
+           "price": string,
+           "quantity": int,
+           "category": string,
+           "description": string,
+           "brand": string
+       }
+   ]
+}
+ 
+ 
+Example:
+{
+   "service_customer_id": "123456789",
+   "transaction_id": "12345678910",
+   "transaction_date": "2020-01-09",
+   "transaction_total": "200",
+   "source": "biotrack",
+   "items": [
+       {
+           "product_name": "product1",
+           "price": "15",
+           "quantity": 5,
+           "category": "categoria example",
+           "description": "description example",
+           "brand": "brand example"
+       },
+       {
+           "product_name": "product2",
+           "price": "15",
+           "quantity": 5,
+           "category": "categoria example",
+           "description": "description example",
+           "brand": "brand example"
+       }
+   ]
+}
+ 
+ 
+ 
+ 
+Response.
+The response is returned in the following JSON string
+If the transaction doesn’t exist in Sprout it will return
+{
+status: "success",
+code: "200",
+description: "Ok",
+details: "Transactions saved succesfully!"
+}
+
+If a transaction already exist in sprout it will return the following error message:
+
+If the transaction exist in Sprout it will return 
+{
+status: "error",
+code: "401",
+description: "Unauthorized",
+details: "Transaction exist in the database"
+}
