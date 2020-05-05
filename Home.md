@@ -1,4 +1,4 @@
-### Welcome to the api wiki!
+### ## Welcome to the API Wiki!
 
 ## Let's build something GREAT together!
 
