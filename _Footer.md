@@ -1,0 +1,1 @@
+![Sprout - #1 Cannabis CRM & Marketing Platform](https://sprout.online/wp-content/uploads/2019/11/logo-sprout-v2.png)
