@@ -4,4 +4,4 @@ After your account is created, login to your dashboard at https://sprout.online.
 
 When creating your account, you had to choose a keyword. A keyword is a one word, alphanumeric, case-insensitive identifier for your text club. A majority of the API calls will require you to provide this keyword. You can have multiple keywords within your account.
 
-If you do not have a Sprout account please email hello@sprout.online to request API client id (cid), password and secret (sec) credentials
+If you do not have a Sprout account please email hello@sprout.online to request API client id (cid), password and secret (sec) credentials.
