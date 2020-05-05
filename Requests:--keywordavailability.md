@@ -1,6 +1,6 @@
 Details The keywordavailability action checks if a keyword is available.
 
-*This action is not available by default. Please contact service@textripple.com to inquire.
+*This action is not available by default. Please contact service@sprout.online to inquire.
 
 ####Request Parameters
 
