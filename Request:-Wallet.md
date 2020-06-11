@@ -3,10 +3,15 @@ The end point wallet returns contact data and loyalty points earned from POS via
 End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550001
 
 ####Request Parameters
+
 #####act String [Required] The action you are performing.
+
 #####phn String [Required] 10 digit customer phone number.
 
+![](https://sprout.online/wp-content/uploads/2020/06/Screen-Shot-2020-06-10-at-10.50.49-PM.png)
+
 **Example of a request:**
+
 ####Response The response is returned as JSON string.
 
 `status: "success",
