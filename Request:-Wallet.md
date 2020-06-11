@@ -1,6 +1,5 @@
 ## Details.
 The end point wallet returns contact data and loyalty points earned from POS via sending a phone number.
-End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550001
 
 **Request Parameters**
 
@@ -11,6 +10,8 @@ End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550
 
 
 **Example of a request:**
+
+End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550001
 
 ####Response The response is returned as JSON string.
 
