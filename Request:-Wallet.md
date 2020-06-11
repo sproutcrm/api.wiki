@@ -2,65 +2,77 @@
 The end point wallet returns contact data and loyalty points earned from POS via sending a phone number.
 End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550001
 
-####Request Parameters
+**Request Parameters**
 
 #####act String [Required] The action you are performing.
 
 #####phn String [Required] 10 digit customer phone number.
 
-![](https://sprout.online/wp-content/uploads/2020/06/Screen-Shot-2020-06-10-at-10.50.49-PM.png)
+
 
 **Example of a request:**
 
 ####Response The response is returned as JSON string.
 
-`status: "success",
-code: "200",
-description: "Ok",
-details: "Wallet information of the contact 3189739014",
-customer_info: 
+status: "success",  
+code: "200",  
+description: "Ok",  
+details: "Wallet information of the contact 3189739014",  
+customer_info:  
 {
-phn: "3189739014",
-firstname: "JESUS",
-lastname: "JOSE",
-email: "luis@sprout.online",
-gender: "m",
-address: null,
-city: null,
-county: null,
-state: "AL",
-zipcode: null,
-country: "USA",
-lat: null,
-lng: null,
-dob: "1988-08-06",
-anniversary: null,
-cdte: "2020-05-28 13:05:48",
-stmp: "2020-06-06 03:16:47"
-},
-wallet: 
-{
-business_name: "Sprout test",
-business_id: "miaaaa0001",
-points_source: "treez",
-points_location: "miaaaa0001_yte4otzizgfmntuxnzk1owewz",
-points_balance: "2000.0000",
-points_type: "Points"
-Rewards: {
-reward_type: "%",
-reward_points: "10",
-reward_total: "10",
-Reward_description: "10% OFF",
+phn: "3189739014",  
+firstname: "JESUS",  
+lastname: "JOSE",  
+email: "luis@sprout.online",  
+gender: "m",  
+address: null,  
+city: null,  
+county: null,  
+state: "AL",  
+zipcode: null,  
+country: "USA",  
+lat: null,  
+lng: null,  
+dob: "1988-08-06",  
+anniversary: null,  
+cdte: "2020-05-28 13:05:48",  
+stmp: "2020-06-06 03:16:47" 
+},  
+wallet:  
+{  
+business_name: "Sprout test",  
+business_id: "miaaaa0001",  
+points_source: "treez",  
+points_location: "miaaaa0001_yte4otzizgfmntuxnzk1owewz",  
+points_balance: "2000.0000",  
+points_type: "Points". 
+Rewards: {  
+reward_type: "%",  
+reward_points: "10",  
+reward_total: "10",  
+Reward_description: "10% OFF",  
+}. 
+reward_type: "%",  
+reward_points: "30",  
+reward_total: "30",  
+Reward_description: "30% OFF",  
+}. 
+reward_type: "%",  
+reward_points: "40",  
+reward_total: "40",  
+Reward_description: "40% OFF",  
+}  
 }
-reward_type: "%",
-reward_points: "30",
-reward_total: "30",
-Reward_description: "30% OFF",
-}
-reward_type: "%",
-reward_points: "40",
-reward_total: "40",
-Reward_description: "40% OFF",
-}
-}
-`
+
+**Error messages:**
+
+Case the customer doesn’t exist in Sprout  
+`{
+status: "error",
+code: "401",
+description: "Unauthorized",
+details: "Phone number does not exist in our database"
+}`
+
+
+
