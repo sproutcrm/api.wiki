@@ -14,55 +14,56 @@ End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550
 
 ####Response The response is returned as JSON string.
 
-status: "success",  
-code: "200",  
-description: "Ok",  
-details: "Wallet information of the contact 3189739014",  
-customer_info:  
+`status: "success",
+code: "200",
+description: "Ok",
+details: "Wallet information of the contact 3189739014",
+customer_info: 
 {
-phn: "3189739014",  
-firstname: "JESUS",  
-lastname: "JOSE",  
-email: "luis@sprout.online",  
-gender: "m",  
-address: null,  
-city: null,  
-county: null,  
-state: "AL",  
-zipcode: null,  
-country: "USA",  
-lat: null,  
-lng: null,  
-dob: "1988-08-06",  
-anniversary: null,  
-cdte: "2020-05-28 13:05:48",  
-stmp: "2020-06-06 03:16:47" 
-},  
-wallet:  
-{  
-business_name: "Sprout test",  
-business_id: "miaaaa0001",  
-points_source: "treez",  
-points_location: "miaaaa0001_yte4otzizgfmntuxnzk1owewz",  
-points_balance: "2000.0000",  
-points_type: "Points". 
-Rewards: {  
-reward_type: "%",  
-reward_points: "10",  
-reward_total: "10",  
-Reward_description: "10% OFF",  
-}. 
-reward_type: "%",  
-reward_points: "30",  
-reward_total: "30",  
-Reward_description: "30% OFF",  
-}. 
-reward_type: "%",  
-reward_points: "40",  
-reward_total: "40",  
-Reward_description: "40% OFF",  
-}  
+phn: "3189739014",
+firstname: "JESUS",
+lastname: "JOSE",
+email: "luis@sprout.online",
+gender: "m",
+address: null,
+city: null,
+county: null,
+state: "AL",
+zipcode: null,
+country: "USA",
+lat: null,
+lng: null,
+dob: "1988-08-06",
+anniversary: null,
+cdte: "2020-05-28 13:05:48",
+stmp: "2020-06-06 03:16:47"
+},
+wallet: 
+{
+business_name: "Sprout test",
+business_id: "miaaaa0001",
+points_source: "treez",
+points_location: "miaaaa0001_yte4otzizgfmntuxnzk1owewz",
+points_balance: "2000.0000",
+points_type: "Points"
+Rewards: {
+reward_type: "%",
+reward_points: "10",
+reward_total: "10",
+Reward_description: "10% OFF",
 }
+reward_type: "%",
+reward_points: "30",
+reward_total: "30",
+Reward_description: "30% OFF",
+}
+reward_type: "%",
+reward_points: "40",
+reward_total: "40",
+Reward_description: "40% OFF",
+}
+}
+`
 
 **Error messages:**
 
