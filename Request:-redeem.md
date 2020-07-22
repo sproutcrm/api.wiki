@@ -1,4 +1,4 @@
-Use the act redeem in your request to communicate to Sprout of the redemption of a reward and send the details of the transaction.
+Use the act redeem in your request to communicate to Sprout of the redemption of a reward with loyalty points from the method "wallet" and send the details of the transaction.
 
 ## Details.
 Use the act redeem in your request to communicate to Sprout of the redemption of a reward and send the details of the transaction.
