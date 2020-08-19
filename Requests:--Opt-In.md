@@ -10,6 +10,8 @@ Because the optin action itself sends a text message to a recipient's handset, w
 
 #####phn String [Required] 10 digit customer phone number.
 
+#####status String [Optional] Optional parameter, expects FALSE or TRUE
+
 ####Example Request We don't recommend using GET requests, but this is what it would look like.
 
 https://cid:sec@gateway.textripple.com/api-v3/?act=optin&key=mykeyword&phn=8885550001
@@ -22,3 +24,9 @@ https://cid:sec@gateway.textripple.com/api-v3/?act=optin&key=mykeyword&phn=88855
     "details":"8885550001 was added to the keyword [mykeyword] and is waiting confirmation.",
     "ticket":"2115F-1228H-13006-XXXXX"
 }
+
+----
+
+Status: 
+If the value of the parameter is FALSE the customer will be subscribed as blocked. (Padlock)
+If the value of the parameter is TRUE the customer will be subscribed as active.
