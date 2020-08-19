@@ -27,6 +27,6 @@ https://cid:sec@gateway.textripple.com/api-v3/?act=optin&key=mykeyword&phn=88855
 
 ----
 
-Status: 
+Note about the parameter **Status**: 
 If the value of the parameter is FALSE the customer will be subscribed as blocked. (Padlock)
 If the value of the parameter is TRUE the customer will be subscribed as active.
