@@ -92,3 +92,18 @@ The values of the select or checkbox custom field. This values if a more that on
         }
     }
 }`
+
+* ### **Add Custom Fields:**
+ 
+  Method: **GET**
+
+  `https://gateway.textripple.com/api-v3/?act=customfields&opt=addfield&name=My field&type=select`
+ 
+  **Response**
+
+  `{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "field_id": "20"
+}`
