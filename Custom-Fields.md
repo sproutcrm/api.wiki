@@ -11,14 +11,24 @@ This solution  use a method that allows the following:
 
 ## **Authentication**
 Authentication fields required:
-* **CID:** Customer ID
-* **SEC:** Secret Key
+
+## **CID**
+`String [Required]
+Your Customer ID`
+
+## **SEC**
+`String [Required]
+Your Secret Key`
 
 ## **Request Params**
 
 ### **act**
 `String [Required]
 The action you are performing.`
+
+### **opt**
+`String [Required]
+The action to call the specific method.`
 
 
 
