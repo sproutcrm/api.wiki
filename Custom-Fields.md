@@ -9,6 +9,6 @@ This solution  use a method that allows the following:
 4. Remove custom fields.
 5. Send data to specific phone numbers.
 
-**Request params**
+## **Request params**
 * **CID:** Customer ID
 * **SEC:** Secret
