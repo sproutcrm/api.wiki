@@ -16,7 +16,7 @@ Authentication fields required:
 
 ## **Request Params**
 
-**act**
+### **act**
 `String [Required]
 The action you are performing.`
 
