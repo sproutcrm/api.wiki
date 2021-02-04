@@ -31,11 +31,11 @@ The action you are performing.`
 ### **opt**
 `String [Required]
 Call the specific method on side the action you are performing.`
- * **methods:** 
-     1. listfields
-     2. addfield
-     3. addvalues
-     4. removevalues
+   **methods:** 
+       *  listfields
+       *  addfield
+       *  addvalues
+       *  removevalues
 
 ### **id**
 `Int [Required]
