@@ -65,6 +65,8 @@ The values of the select or checkbox custom field. This values if a more that on
  
   **Response**
 
+  The response is returned as JSON with all custom fields.
+
   `{
     "status": "success",
     "code": "200",
@@ -102,6 +104,8 @@ The values of the select or checkbox custom field. This values if a more that on
  
   **Response**
 
+  The response is returned as JSON with the custom field ID created.
+
   `{
     "status": "success",
     "code": "200",
@@ -117,6 +121,8 @@ The values of the select or checkbox custom field. This values if a more that on
   `https://gateway.textripple.com/api-v3/?act=customfields&opt=addvalues&id=20&values=value1,value2,value3`
  
   **Response**
+
+  The response is returned as JSON with all values of the custom fields (select or checkbox).
 
   `{
     "status": "success",
@@ -139,6 +145,8 @@ The values of the select or checkbox custom field. This values if a more that on
   `https://gateway.textripple.com/api-v3/?act=customfields&opt=removevalues&id=20`
  
   **Response**
+
+  The response is returned as JSON with the confirmation that the value custom field has been deleted.
 
   `{
     "status": "success",
