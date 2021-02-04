@@ -33,8 +33,8 @@ The action you are performing.`
 Call the specific method on side the action you are performing.`
 
 ### **name**
-> `String [Required]
-> The name of the new custom field to add. Max length 45 character string.`
+`String [Required]
+The name of the new custom field to add. Max length 45 character string.`
 
 ### **type**
 `Tinyint [Required]
