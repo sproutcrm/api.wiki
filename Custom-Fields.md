@@ -31,12 +31,12 @@ The action you are performing.`
 Call the specific method on side the action you are performing.`
 
 ### **name**
-`String [Optional]
-The name of the new custom field. Max length 45 character string.`
+`String [Required]
+The name of the new custom field to add. Max length 45 character string.`
 
 ### **type**
-`tinyint [Optional]
-The type of the new custom field (Select -> 0, Checkbox -> 1, Input -> 2). Max length 2 character tinyint.`
+`Tinyint [Required]
+The type (Select -> 0, Checkbox -> 1, Input -> 2) of the new custom field to add. Max length 2 character tinyint.`
 
 
 
