@@ -55,6 +55,7 @@ The values of the select or checkbox custom field. This values if a more that on
 
 **## Example Request**
 
-**### List Custom Fields: **
- **Method: GET**
+## ** List Custom Fields: **
+ 
+**Method: GET**
  `https://gateway.textripple.com/api-v3/?act=customfields&opt=listfields`
