@@ -10,5 +10,5 @@ This solution  use a method that allows the following:
 * Send data to specific phone numbers.
 
 **Fields required**
-CID: Customer ID
-SEC: Secret
+  **CID:** Customer ID
+  **SEC:** Secret
