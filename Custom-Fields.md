@@ -10,6 +10,14 @@ This solution  use a method that allows the following:
 5. Send data to specific phone numbers.
 
 ## **Authentication**
-Authentication fields:
+Authentication fields required:
 * **CID:** Customer ID
 * **SEC:** Secret Key
+
+## **Request Params**
+
+**### act**
+String [Required]
+The action you are performing.
+
+
