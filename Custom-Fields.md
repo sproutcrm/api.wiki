@@ -31,7 +31,7 @@ The action you are performing.`
 `String [Required]
 Call the specific method on side the action you are performing.`
 
-**- methods:** 
+**Methods:** 
    * listfields
    * addfield
    * addvalues
@@ -55,7 +55,7 @@ The values of the select or checkbox custom field. This values if a more that on
 
 ## **Examples Request:**
 
-### **List Custom Fields:**
+* ### **List Custom Fields:**
  
 **Method: GET**
 
