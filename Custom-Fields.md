@@ -26,18 +26,18 @@ Your Secret Key`
 `String [Required]
 The action you are performing.`
 
- **Action:** 
-   * customfields
+   **Action:** 
+    * customfields
 
 ### **opt**
 `String [Required]
 Call the specific method on side the action you are performing.`
 
- **Methods:** 
-   * listfields
-   * addfield
-   * addvalues
-   * removevalues
+   **Methods:** 
+    * listfields
+    * addfield
+    * addvalues
+    * removevalues
 
 ### **id**
 `Int [Required]
