@@ -28,8 +28,6 @@ The action you are performing.`
 
 ### **opt**
 `String [Required]
-***
-
 Call the specific method on side the action you are performing.`
 
 ### **name**
