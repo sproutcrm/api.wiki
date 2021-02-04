@@ -10,5 +10,6 @@ This solution  use a method that allows the following:
 5. Send data to specific phone numbers.
 
 ## **Request params**
+Params required of user account:
 * **CID:** Customer ID
 * **SEC:** Secret
