@@ -24,11 +24,17 @@ Your Secret Key`
 
 ### **act**
 `String [Required]
-The action you are performing.`
+The action you are performing.
+ * **action:** customfields `
+
 
 ### **opt**
 `String [Required]
 Call the specific method on side the action you are performing.`
+
+### **id**
+`Int [Required]
+The ID of the custom field. Max length 11 character int.`
 
 ### **name**
 `String [Required]
@@ -37,3 +43,8 @@ The name of the new custom field to add. Max length 45 character string.`
 ### **type**
 `String [Required]
 The type of the new custom field to add. Types: select (0), checkbox (1) e input (2). Max length 8 character string.`
+
+### **values**
+`String [Required]
+The type of the new custom field to add. Types: select (0), checkbox (1) e input (2). Max length 8 character string.`
+
