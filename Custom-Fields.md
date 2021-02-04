@@ -59,6 +59,41 @@ The values of the select or checkbox custom field. This values if a more that on
 
 * ### **List Custom Fields:**
  
-  **Method: GET**
+  Method: **GET**
 
   `https://gateway.textripple.com/api-v3/?act=customfields&opt=listfields`
+
+* ### **List Custom Fields:**
+ 
+  **Method:** GET
+
+  `https://gateway.textripple.com/api-v3/?act=customfields&opt=listfields`
+ 
+  **Response**
+  `{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "data": {
+        "19": {
+            "field_id": 19,
+            "field_name": "Dog's Name",
+            "field_type": "text"
+        },
+        "860": {
+            "field_id": 860,
+            "field_name": "My new field",
+            "field_type": "select",
+            "value": [
+                {
+                    "id": 6854,
+                    "field_value": "Option 2"
+                },
+                {
+                    "id": 6855,
+                    "field_value": "Option 3"
+                }
+            ]
+        }
+    }
+}`
