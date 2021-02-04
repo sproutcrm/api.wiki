@@ -12,4 +12,4 @@ This solution  use a method that allows the following:
 ## **Request params**
 Params required of customer account:
 * **CID:** Customer ID
-* **SEC:** Secret
+* **SEC:** Secret Key
