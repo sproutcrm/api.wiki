@@ -36,4 +36,4 @@ The name of the new custom field to add. Max length 45 character string.`
 
 ### **type**
 `Tinyint [Required]
-The type (Select -> 0, Checkbox -> 1, Input -> 2) of the new custom field to add. Max length 2 character tinyint.`
+The type of the new custom field to add. Types: select, checkbox e input. Max length 2 character tinyint.`
