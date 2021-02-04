@@ -12,9 +12,9 @@ This solution  use a method that allows the following:
 ## **Authentication**
 Authentication fields required:
 
-* ##### **CID**
-    String [Required]
-    Your Customer ID.
+* #### **CID**
+`String [Required]
+Your Customer ID.`
 
 * ### **SEC**
 `String [Required]
