@@ -53,9 +53,9 @@ The type of the new custom field to add. Types: select (0), checkbox (1) e input
 `String [Required]
 The values of the select or checkbox custom field. This values if a more that one, will be separete by comas. Max length 255 character string. Example: value1, value2, value3,...`
 
-**## Example Request**
+## **Examples Request:**
 
-**### List Custom Fields:**
+### **List Custom Fields:**
  
 **Method: GET**
 
