@@ -12,11 +12,11 @@ This solution  use a method that allows the following:
 ## **Authentication**
 Authentication fields required:
 
-## **CID**
+* ### **CID**
 `String [Required]
 Your Customer ID`
 
-## **SEC**
+* ### **SEC**
 `String [Required]
 Your Secret Key`
 
@@ -31,8 +31,8 @@ The action you are performing.`
 Call the specific method on side the action you are performing.`
 
 ### **opt**
-`String [Required]`
-`Call the specific method on side the action you are performing.`
+`String [Required]
+Call the specific method on side the action you are performing.`
 
 
 
