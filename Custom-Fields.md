@@ -28,7 +28,11 @@ The action you are performing.`
 
 ### **opt**
 `String [Required]
-The action to call the specific method.`
+Call the specific method on side the action you are performing.`
+
+### **opt**
+`String [Required]`
+`Call the specific method on side the action you are performing.`
 
 
 
