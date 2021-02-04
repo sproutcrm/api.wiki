@@ -93,6 +93,7 @@ The values of the select or checkbox custom field. This values if a more that on
     }
 }`
 
+
 * ### **Add Custom Fields:**
  
   Method: **GET**
@@ -107,6 +108,7 @@ The values of the select or checkbox custom field. This values if a more that on
     "description": "Ok",
     "field_id": "20"
 }`
+
 
 * ### **Add Custom Field Value:**
  
@@ -126,6 +128,23 @@ The values of the select or checkbox custom field. This values if a more that on
             "24",
             "25"
         ],
+        "success": true
+    }
+}`
+
+* ### **Remove Custom Field Value:**
+ 
+  Method: **GET**
+
+  `https://gateway.textripple.com/api-v3/?act=customfields&opt=removevalues&id=20`
+ 
+  **Response**
+
+  `{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "data": {
         "success": true
     }
 }`
