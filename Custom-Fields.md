@@ -53,7 +53,7 @@ The type of the new custom field to add. Types: select (0), checkbox (1) e input
 
 ### **values**
 `String [Required]
-The values of the select or checkbox custom field. This values if a more that one, will be separete by comas. Max length 255 character string. Example: value1, value2, value3,...`
+The values of the select or checkbox custom field. This values if a more that one, will be separete by comas. Max length 255 character string. Example: value1,value2,value3,...`
 
 ## **Examples Request:**
 
@@ -106,4 +106,26 @@ The values of the select or checkbox custom field. This values if a more that on
     "code": "200",
     "description": "Ok",
     "field_id": "20"
+}`
+
+* ### **Add Custom Field Value:**
+ 
+  Method: **GET**
+
+  `https://gateway.textripple.com/api-v3/?act=customfields&opt=addvalues&id=20&values=value1,value2,value3`
+ 
+  **Response**
+
+  `{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "data": {
+        "id": [
+            "23",
+            "24",
+            "25"
+        ],
+        "success": true
+    }
 }`
