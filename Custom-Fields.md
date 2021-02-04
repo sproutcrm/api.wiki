@@ -24,8 +24,8 @@ Your Secret Key`
 
 ### **act**
 `String [Required]
-The action you are performing.
- * **action:** customfields `
+The action you are performing.`
+ * **action:** customfields
 
 
 ### **opt**
