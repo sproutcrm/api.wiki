@@ -62,12 +62,6 @@ The values of the select or checkbox custom field. This values if a more that on
   Method: **GET**
 
   `https://gateway.textripple.com/api-v3/?act=customfields&opt=listfields`
-
-* ### **List Custom Fields:**
- 
-  **Method:** GET
-
-  `https://gateway.textripple.com/api-v3/?act=customfields&opt=listfields`
  
   **Response**
   `{
