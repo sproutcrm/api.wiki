@@ -27,12 +27,10 @@ Your Secret Key`
 The action you are performing.`
  * **action:** customfields
 
-
 ### **opt**
 `String [Required]
 Call the specific method on side the action you are performing.`
- 
-***
+
 **methods:** 
    * listfields
    * addfield
