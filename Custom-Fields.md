@@ -31,11 +31,11 @@ The action you are performing.`
 `String [Required]
 Call the specific method on side the action you are performing.`
 
-**methods:** 
-   * listfields
-   * addfield
-   * addvalues
-   * removevalues
+ **methods:** 
+    * listfields
+    * addfield
+    * addvalues
+    * removevalues
 
 ### **id**
 `Int [Required]
@@ -51,5 +51,5 @@ The type of the new custom field to add. Types: select (0), checkbox (1) e input
 
 ### **values**
 `String [Required]
-The type of the new custom field to add. Types: select (0), checkbox (1) e input (2). Max length 8 character string.`
+The values of the select or checkbox custom field. This values if a more that one, will be separete by comas. Max length 255 character string. Example: value1, value2, value3,...`
 
