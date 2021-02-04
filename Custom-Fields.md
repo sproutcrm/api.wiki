@@ -35,5 +35,5 @@ Call the specific method on side the action you are performing.`
 The name of the new custom field to add. Max length 45 character string.`
 
 ### **type**
-`Tinyint [Required]
-The type of the new custom field to add. Types: select (0), checkbox (1) e input (2). Max length 2 character tinyint.`
+`String [Required]
+The type of the new custom field to add. Types: select (0), checkbox (1) e input (2). Max length 8 character string.`
