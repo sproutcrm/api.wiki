@@ -92,14 +92,9 @@ The response is returned as JSON string.
 }`
 
 
-
-
-
 ***
 
-
-
-# **iPush a Custom Field**
+## **iPush a Custom Field**
 
  To send data to a specific number, do the following:
 
@@ -114,15 +109,15 @@ The response is returned as JSON string.
 
   To send a string using the input "text", is necessary to sent the ID of custom field and the text.
 
-    Example:
+  Example:
   
-    https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted
+    `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
 
-    ### **Params required**
+  ### **Params required**
 
-      **Custom Field ID:** 8
+    **Custom Field ID:** 8
 
-      **Text to send:** I confirm to accepted
+    **Text to send:** I confirm to accepted
 
 
 
