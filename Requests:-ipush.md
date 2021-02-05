@@ -116,7 +116,7 @@ The response is returned as JSON string.
 
     Example:
   
-    `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
+    https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted
 
      ### **Params required**
 
@@ -132,7 +132,7 @@ The response is returned as JSON string.
 
     Example:
   
-    `https://gatetesta.simplismarter.com/api-v3/?act=ipush&key=mykeyword&phn=3189739014&24=26&24=27&24=29`
+    https://gatetesta.simplismarter.com/api-v3/?act=ipush&key=mykeyword&phn=3189739014&24=26&24=27&24=29
 
     ### **Params required**
 
