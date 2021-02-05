@@ -92,6 +92,8 @@ The response is returned as JSON string.
 }`
 
 
+
+
 ***
 
 # **iPush a Custom Field**
@@ -104,7 +106,7 @@ To send data to a specific number, do the following:
 
  Method: **GET**
 
- ## **Input**
+ ## **Input text (Single Input Value)**
 
   To send a string using the input "text", is necessary to sent the ID of custom field and the text.
 
@@ -114,9 +116,24 @@ To send data to a specific number, do the following:
 
   ### **Params required**
 
-   **ID costum field:** 8
+   **Custom Field ID:** 8
 
    **Text to send:** I confirm to accepted
+
+
+ ## **Select or Checkbox (Multiple Select (Drop-Down Menu  / Checkbox List))**
+
+  To send data is necessary to sent the ID of custom field and the ID of the custom field value.
+
+  Example:
+  
+  `https://gatetesta.simplismarter.com/api-v3/?act=ipush&key=mykeyword&phn=3189739014&24=26&24=27&24=29`
+
+  ### **Params required**
+
+   **Custom Field ID:** 24
+
+   **Custom Field values ID:** 26, 27, 29
 
     
 
