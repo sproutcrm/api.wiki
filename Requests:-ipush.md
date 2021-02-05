@@ -106,7 +106,7 @@ To send data to a specific number, do the following:
 
  ## **Input**
 
-  To send a string using the input "text", is necessary to sent the ID of custom field and the text. Example:
+  To send a string using the input "text", is necessary to sent the ID of custom field and the text.
 
   ### **Params required**
 
@@ -114,5 +114,9 @@ To send data to a specific number, do the following:
 
     **text to send:** I confirm to accepted
 
-    `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
+  Example:
+  
+  `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
+
+    
 
