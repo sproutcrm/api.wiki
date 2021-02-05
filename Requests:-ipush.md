@@ -94,7 +94,10 @@ The response is returned as JSON string.
 
 
 
+
 ***
+
+
 
 # **iPush a Custom Field**
 
@@ -105,6 +108,7 @@ To send data to a specific number, do the following:
  `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&24=26&24=27&24=29`
 
  Method: **GET**
+
 
  ## **Input text (Single Input Value)**
 
@@ -119,6 +123,7 @@ To send data to a specific number, do the following:
    **Custom Field ID:** 8
 
    **Text to send:** I confirm to accepted
+
 
 
  ## **Select or Checkbox (Multiple Select (Drop-Down Menu  / Checkbox List))**
