@@ -90,3 +90,15 @@ The response is returned as JSON string.
     "details": "‪(XXX) XXX-XXXX‬ info was updated. And loyalty poitns was added to a new location created: Texas Local B",
     "notification_sended": true
 }`
+
+#### iPush a Custom Field
+
+To send data to a specific number, do the following:
+
+ **API REST:*
+
+ `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&24=26&24=27&24=29`
+
+ Method: **GET**
+
+
