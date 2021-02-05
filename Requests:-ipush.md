@@ -112,13 +112,13 @@ The response is returned as JSON string.
 
   ## **Input text (Single Input Value)**
 
-    To send a string using the input "text", is necessary to sent the ID of custom field and the text.
+  To send a string using the input "text", is necessary to sent the ID of custom field and the text.
 
     Example:
   
     https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted
 
-     ### **Params required**
+    ### **Params required**
 
       **Custom Field ID:** 8
 
@@ -128,7 +128,7 @@ The response is returned as JSON string.
 
   ## **Select or Checkbox (Multiple Select (Drop-Down Menu  / Checkbox List))**
 
-    To send data is necessary to sent the ID of custom field and the ID of the custom field value.
+  To send data is necessary to sent the ID of custom field and the ID of the custom field value.
 
     Example:
   
@@ -136,9 +136,9 @@ The response is returned as JSON string.
 
     ### **Params required**
 
-     **Custom Field ID:** 24
+      **Custom Field ID:** 24
 
-     **Custom Field values ID:** 26, 27, 29
+      **Custom Field values ID:** 26, 27, 29
 
     
 
