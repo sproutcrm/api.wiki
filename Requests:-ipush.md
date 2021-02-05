@@ -100,7 +100,19 @@ To send data to a specific number, do the following:
 
  **API REST:**
 
- `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&**24=26**&24=27&24=29`
+ `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&24=26&24=27&24=29`
 
  Method: **GET**
+
+ ### **Input**
+
+  To send a string using the input "text", is necessary to sent the ID of custom field and the text. Example:
+
+  #### **Params required**
+
+   **ID costum field:** 8
+
+   **text to send:** I confirm to accepted
+
+   `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
 
