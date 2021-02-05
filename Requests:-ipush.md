@@ -105,7 +105,7 @@ The response is returned as JSON string.
   Method: **GET**
 
 
-  * ### **Input text (Single Input Value)**
+ * ### **Input text (Single Input Value)**
 
   To send a string using the input "text", is necessary to sent the ID of custom field and the text.
 
@@ -120,8 +120,7 @@ The response is returned as JSON string.
     Text to send: I confirm to accepted
 
 
-
-  * ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
+ * ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
 
   To send data is necessary to sent the ID of custom field and the ID of the custom field value.
 
