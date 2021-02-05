@@ -111,28 +111,28 @@ The response is returned as JSON string.
 
    Example:
   
-    `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
+     `https://gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&8=I confirm to accepted`
 
    #### **Params required**
 
-     Custom Field ID: 8
+     `Custom Field ID: 8`
 
-     Text to send: I confirm to accepted
+     `Text to send: I confirm to accepted`
 
 
- * ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
+  * ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
 
-  To send data is necessary to sent the ID of custom field and the ID of the custom field value.
+    To send data is necessary to sent the ID of custom field and the ID of the custom field value.
 
-  Example:
+    Example:
   
-    https://gatetesta.simplismarter.com/api-v3/?act=ipush&key=mykeyword&phn=3189739014&24=26&24=27&24=29
+      `https://gatetesta.simplismarter.com/api-v3/?act=ipush&key=mykeyword&phn=3189739014&24=26&24=27&24=29`
 
-  #### **Params required**
+    #### **Params required**
 
-     Custom Field ID: 24
+      `Custom Field ID: 24`
 
-     Custom Field values ID: 26, 27, 29
+      `Custom Field values ID: 26, 27, 29`
 
     
 
