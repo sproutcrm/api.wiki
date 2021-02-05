@@ -121,7 +121,7 @@ The response is returned as JSON string.
 
 
 
-  ### **Select or Checkbox (Multiple Select (Drop-Down Menu  / Checkbox List))**
+  ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
 
   To send data is necessary to sent the ID of custom field and the ID of the custom field value.
 
