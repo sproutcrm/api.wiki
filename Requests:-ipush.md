@@ -117,7 +117,7 @@ The response is returned as JSON string.
 
      `Custom Field ID: 8`
 
-     `Text to send: I confirm to accepted`
+     `Text to send: I confirm`
 
 
   * ### **Select or Checkbox (Drop-Down Menu / Multiple Select (Checkbox List))**
