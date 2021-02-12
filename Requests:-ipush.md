@@ -74,23 +74,37 @@ The ipush action allows you to assign certain datum to a phone number.
     String [Optional] [Recommended]
     The name of the location where the data comes from.
 
-#### Example Request
+##### signature (just on POST request)
+	String [Optional] [Recommended]
+	A base64 encoded image signature file like:
+	data:image/png;base64,aAaAaAAaAAaaaAaAAAaaaaAAAaa
+
+
+
+#### Example GET Request 
 We don't recommend using GET requests, but this is what it would look like.
 
     https://cid:sec@gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&firstname=John&dob=1982-01-05&source=sprout&location_name=Texas%20Local%20B
+
+#### Example POST Request 
+Now we enable POST requests on **ipush** method with the same fields like GET request.
+
+    https://cid:sec@gateway.textripple.com/api-v3/
+
 
 #### Response
 The response is returned as JSON string.
 
 
-`{
+```json
+{
     "status": "success",
     "code": "200",
     "description": "Ok",
     "details": "‪(XXX) XXX-XXXX‬ info was updated. And loyalty poitns was added to a new location created: Texas Local B",
     "notification_sended": true
-}`
-
+}
+```
 
 ***
 
@@ -134,5 +148,10 @@ The response is returned as JSON string.
 
       `Custom Field values ID: 26, 27, 29`
 
-    
 
+------------
+
+
+
+
+ 
