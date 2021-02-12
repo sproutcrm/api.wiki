@@ -89,7 +89,18 @@ We don't recommend using GET requests, but this is what it would look like.
 #### Example POST Request 
 Now we enable POST requests on **ipush** method with the same fields like GET request.
 
-    https://cid:sec@gateway.textripple.com/api-v3/
+
+- **act** = ipush
+- **key** = mykeyword
+- **phn** = 888555000
+- **firstname** = John
+- **dob** = 1982-01-05
+- **source** = sprout
+- **location_name** = Texas
+- **signature** = data:image/png;base64,iVBORw0KGgoAAAANSUh
+
+
+        https://cid:sec@gateway.textripple.com/api-v3/
 
 
 #### Response
