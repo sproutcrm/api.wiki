@@ -76,7 +76,7 @@ The ipush action allows you to assign certain datum to a phone number.
 
 ##### signature (just on POST request)
 	String [Optional] [Recommended]
-	A base64 encoded image signature file like:
+	A base64 encoded signature image file like:
 	data:image/png;base64,aAaAaAAaAAaaaAaAAAaaaaAAAaa
 
 
