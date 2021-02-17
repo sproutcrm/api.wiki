@@ -88,7 +88,7 @@ We don't recommend using GET requests, but this is what it would look like.
 
 #### Example POST Request 
 Now we enable POST requests on **ipush** method with the same fields like GET request.
-
+Send Data by **form-data**
 
 - **act** = ipush
 - **key** = mykeyword
