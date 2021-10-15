@@ -30,13 +30,13 @@ To create a new Reward the following form-data are required:
 
 **description:** A string value.
 
-###Endpoint:
+####Endpoint:
 
 ```text
 https://cid:sec@gateway.textripple.com/api-v3/?act=loyalty_rewards&opt=add
 ```
 
-###Response
+#####Response
 
 ```json
 {
