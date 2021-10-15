@@ -30,13 +30,13 @@ To create a new Reward the following form-data are required:
 
 **description:** A string value.
 
-####Endpoint:
+**Endpoint**
 
 ```text
 https://cid:sec@gateway.textripple.com/api-v3/?act=loyalty_rewards&opt=add
 ```
 
-#####Response
+**Response**
 
 ```json
 {
@@ -71,13 +71,13 @@ The next form-data fields are optional to update Reward (at least one of them sh
 
 **description:** A string value.
 
-###Endpoint:
+**Endpoint**
 
 ```text
 https://cid:sec@gateway.textripple.com/api-v3/?act=loyalty_rewards&opt=update
 ```
 
-###Response
+**Response**
 
 ```json
 {
@@ -96,13 +96,13 @@ To delete a Reward the following form-data is required:
 
 **id:** An ID of Reward.
 
-###Endpoint:
+**Endpoint**
 
 ```text
 https://cid:sec@gateway.textripple.com/api-v3/?act=loyalty_rewards&opt=delete
 ```
 
-###Response
+**Response**
 
 ```json
 {
