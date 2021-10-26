@@ -11,11 +11,11 @@ customer_status()
 
 #####allowMarketing true or false or 1 or 0 [Required] status parameter.
 
-####Example Request We don't recommend using GET requests, but this is what it would look like.
+Example Request We don't recommend using GET requests, but this is what it would look like.
 
 https://cid:sec@gateway.textripple.com/api-v3/?act=customer_status&keyword=mykeyword&phn=8885550001
 
-####Response The response is returned as JSON string.
+**Response The response is returned as JSON string.
 
 {
     "status":"success",
