@@ -1,8 +1,8 @@
 customer_status()
 
-####Details This action allows you update the status of the contact.
+**Details This action allows you update the status of the contact.**
 
-####Request Parameters
+**Request Parameters**
 #####act String [Required] The action you are performing.
 
 #####keyword String [Required] Your account keyword.
@@ -21,4 +21,12 @@ https://cid:sec@gateway.textripple.com/api-v3/?act=customer_status&keyword=mykey
     "status":"success",
     "code":"200",
     "details": "Contact Status was updated succesfully"
+}
+
+**Error messages:**
+Case the customer status not receive marketing campains 
+{
+    "status":"error",
+    "code":"400",
+    "details": "This customer has decided to not receive Marketing campaigns by texting STOP"
 }
