@@ -25,6 +25,7 @@ https://cid:sec@gateway.textripple.com/api-v3/?act=customer_status&keyword=mykey
 
 **Error messages:**
 Case the customer status not receive marketing campains 
+
 {
     "status":"error",
     "code":"400",
