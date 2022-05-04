@@ -79,7 +79,11 @@ The ipush action allows you to assign certain datum to a phone number.
 	A base64 encoded signature image file like:
 	data:image/png;base64,aAaAaAAaAAaaaAaAAAaaaaAAAaa
 
+##### wm_brand_id
+    Integer [Optional]
 
+##### wm_brand_name
+    String [Optional]
 
 #### Example GET Request 
 We don't recommend using GET requests, but this is what it would look like.
