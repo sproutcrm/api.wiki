@@ -17,8 +17,54 @@ https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=31XXXXXX14
 ```
 
 **Response** 
-The response is returned as JSON string.
 
+The response is returned as JSON string.
+Schema:
+```
+{
+   status: string,
+   code: integer,
+   description: string,
+   details: string,
+   customer_info:{
+      phn: string,
+      firstname: string,
+      lastname: string,
+      email: string,
+      gender: string,
+      address: string,
+      city: string,
+      county: string,
+      state: string,
+      zipcode: string,
+      country: string,
+      lat: decimal,
+      lng: decimal,
+      dob: string,
+      anniversary: string,
+      cdte: string,
+      stmp: string
+   },
+   wallet: Object<Wallet> {
+      business_name: string,
+      business_id: string,
+      points_source: string,
+      points_location: string,
+      points_balance: decimal,
+      points_type: string,
+      Rewards: Array<Rewards> [
+         {
+            reward_type: string,
+            reward_points: decimal,
+            reward_total: decimal,
+            Reward_description: string
+         }
+      ]
+   }
+}
+```
+
+Example:
 ```json
 {
    "status":"success",
