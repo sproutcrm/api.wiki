@@ -3,17 +3,21 @@ The end point wallet returns contact data and loyalty points earned from POS via
 
 **Request Parameters**
 
-#####act String [Required] The action you are performing.
+| Key | Value           | Description                    | Required |
+|-----|-----------------|--------------------------------|----------|
+| act | wallet          | The action you are performing. | `true`     |
+| phn | 31XXXXXX14 | The action you are performing. | `true`     |
 
-#####phn String [Required] 10 digit customer phone number.
 
 
+**Request example:**
 
-**Example of a request:**
+```
+https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=31XXXXXX14
+```
 
-End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550001
-
-####Response The response is returned as JSON string.
+**Response** 
+The response is returned as JSON string.
 
 ```json
 {
@@ -22,10 +26,10 @@ End Point: https://cid:sec@gateway.textripple.com/api-v3/?act=wallet&phn=8885550
    "description":"Ok",
    "details":"Wallet information of the contact 3189739014",
    "customer_info":{
-      "phn":"3189739014",
-      "firstname":"JESUS",
-      "lastname":"JOSE",
-      "email":"luis@sprout.online",
+      "phn":"31XXXXXX14",
+      "firstname":"Sprout",
+      "lastname":"Contact",
+      "email":"contact@sprout.online",
       "gender":"m",
       "address":null,
       "city":null,
